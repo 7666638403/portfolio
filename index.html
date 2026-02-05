@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raj Garande</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <!-- ===== Navigation Bar ===== -->
+  <nav class="navbar">
+    <div class="logo">
+      <a href="#home" class="logo-link">Raj Garande<span>.</span></a>
+    </div>
+
+    <div class="hamburger">
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#information">Information</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== Hero Section ===== -->
+  <section id="home" class="hero">
+    <div class="hero-container">
+      <div class="hero-text">
+        <h1>Hello, I'm <span>Rajkumar Mahadev Garande</span></h1>
+        <h2 class="typing-text"></h2>
+        <p>I'm an Electronics and Telecommunication Engineering student passionate about web development,
+          innovation, and technology.</p>
+        <div class="buttons">
+          <a href="data/Raj Garande Resume.pdf" class="btn" target="_blank">View Resume</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+
+        <div class="social-icons"><br><br>
+          <a href="https://www.linkedin.com/in/rajkumar-garande/" target="_blank">
+            <img src="data/linkedin-icon.png" alt="LinkedIn" class="emoji-icon">
+          </a>
+          <a href="https://github.com/7666638403" target="_blank">
+            <img src="data/GitHub.png" alt="GitHub" class="emoji-icon">
+          </a>
+          <a href="https://www.instagram.com/raj_garande?utm_source=qr&igsh=dmxiaXVhNjF4YWtn" target="_blank">
+            <img src="data/instagram_logo.png" alt="Instagram" class="emoji-icon">
+          </a>
+          <a href="https://www.youtube.com/@Raj_Garande" target="_blank">
+            <img src="data/youtube.png" alt="YouTube" class="emoji-icon">
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="data/profile.png" alt="Rajkumar Garande Photo" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== About Section ===== -->
+  <section id="about" class="about-section">
+    <div class="container">
+      <h2>About Me</h2>
+      <p class="bio">
+        I am Rajkumar Mahadev Garande, an enthusiastic E&Tc Engineering student with a strong passion for coding,
+        innovation, and technology. I enjoy creating interactive and responsive projects, exploring new tools like
+        Arduino, Python, MATLAB, and web development frameworks. With experience in workshops, internships, and
+        competitions, I strive to solve real-world problems and constantly enhance my skills. I am driven by curiosity,
+        creativity, and a desire to make meaningful contributions in the tech world.
+      </p>
+
+      <div class="about-cards">
+        <div class="card">
+          <h3>Education</h3>
+          <ul>
+            <li>Third-year Electronics & Telecommunication Engineering student at SKN Sinhgad College of Engineering,
+              Korti, Pandharpur.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Achievements</h3>
+          <ul>
+            <li>Winner of Electra Design 2k24</li>
+            <li>Aaditya 2k25 Best Cycle Athletic Award</li>
+            <li>Spectrum Circuit Sudoku Winner 🥇 2k25</li>
+            <!-- <li><span class="counter" data-target="100">0</span>+ 📜 Certificates</li> -->
+            <li>Conducted multiple PCB design workshops<span class="project-counter"></span></li>
+             
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Software Skills</h3>
+          <ul>
+            <li>MATLAB</li>
+            <li>Eagle</li>
+            <li>Proteus</li>
+            <li>Multisim</li>
+            <li>Keil</li>
+            <li>Arduino IDE</li>
+            <li>Blynk Cloud</li>
+            <li>Processing</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Information Section ===== -->
+  <section id="information" class="info-section">
+    <div class="container">
+      <h2>Information</h2>
+      <div class="info-cards">
+        <div class="card">
+          <h3>Projects</h3>
+          <p>
+            Completed <span class="counter" data-target="30">0</span>+ 💻 projects in IoT, PCB Design, Web Development,
+            and Embedded Systems.
+          </p>
+          <a href="projects.html" class="btn">View Projects</a>
+        </div>
+
+        <div class="card">
+          <h3>Workshops & Internships</h3>
+          <p>
+            Participated and conducted multiple hands-on workshops and internships, gaining practical skills in
+            electronics, PCB design, and web development.
+          </p>
+          <a href="workshops.html" class="btn">View Workshops & Internships</a>
+        </div>
+
+        <div class="card">
+          <h3>Certificates</h3>
+          <p>
+            Earned over <span class="counter" data-target="100">0</span>+ 📜 certificates across courses, workshops, and
+            competitions.
+          </p>
+          <a href="certificates.html" class="btn">View Certificates</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ <!-- ===== Contact Section ===== -->
+<section id="contact" class="contact">
+  <h2>Contact Me</h2>
+  <p>Let's connect! Fill out the form below.</p>
+  
+  <form id="contactForm" class="contact-form">
+    <input type="text" name="name" placeholder="Full Name" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="tel" name="mobile" placeholder="Mobile No" pattern="[0-9]{10}" maxlength="10" required>
+    <textarea name="message" rows="4" placeholder="Message" required></textarea>
+    <button type="submit" class="btn">Send Message</button>
+  </form>
+  <p id="responseMsg">✅ Message sent successfully!</p>
+
+  <!-- Contact Info -->
+  <div class="contact-info"><br>
+    <p>📞 Mobile: <a href="tel:7666638403" style="color:#ffcc00; text-decoration:none;">7666638403</a></p>
+    <p>✉️ Email: <a href="mailto:rajkumargarande12@gmail.com" style="color:#ffcc00; text-decoration:none;">rajkumargarande12@gmail.com</a></p>
+    <p>📍 Address: At Post Gonewadi, Tal. Mangalwedha, Dist. Solapur</p>
+  </div>
+</section>
+
+
+  <script src="script/script.js"></script>
+</body>
+</html>

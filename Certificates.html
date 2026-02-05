@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Certificates</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:"Poppins",sans-serif;}
+  body{
+    min-height:100vh;
+    background:linear-gradient(-45deg,#1e3c72,#2a5298,#0b0b3b,#1b1b7b);
+    background-size:400% 400%;
+    animation: gradientBG 15s ease infinite;
+    color:#fff;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding-bottom:50px;
+  }
+
+  @keyframes gradientBG{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+  }
+
+  header{text-align:center;margin:40px 20px 20px;}
+  header h1{font-size:2.3rem;font-weight:700;opacity:0;transform:translateY(-30px);animation: fadeDown 1s forwards;}
+  header h1 span{color:#ffcc00;}
+  @keyframes fadeDown{to{opacity:1;transform:translateY(0);}}
+  .back-btn{display:inline-block;margin-top:20px;padding:10px 20px;background:#fff;color:#1e3c72;border-radius:8px;font-weight:600;text-decoration:none;transition:0.4s;}
+  .back-btn:hover{background:#ffcc00;color:#000;transform: scale(1.1);}
+  .counter{font-size:1.7rem;color:#ffcc00;font-weight:700;margin-top:10px;opacity:0;transform: translateY(-20px);animation: fadeDown 1s 0.5s forwards;}
+
+  .cards{display:grid;grid-template-columns: repeat(auto-fit,minmax(250px,1fr));gap:25px;width:90%;margin-top:50px;}
+
+  .card{
+    background: rgba(255,255,255,0.1);
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 8px 16px rgba(0,0,0,0.3);
+    transition: transform 0.5s, box-shadow 0.5s, border 0.5s;
+    opacity:0;
+    transform: translateY(40px);
+  }
+
+  .card.show{opacity:1; transform: translateY(0);}
+  .card:hover{
+    transform: translateY(-10px);
+    box-shadow:0 12px 28px rgba(0,255,204,0.6);
+    border:2px solid #00ffcc;
+  }
+
+  .card h3{margin-bottom:10px;font-size:1.3rem;color:#ffcc00;}
+  .card p{font-size:0.9rem;color:#e0e0e0;margin-bottom:0;}
+
+  @media(max-width:768px){
+    header h1{font-size:1.8rem;}
+    .back-btn{padding:8px 16px;font-size:0.9rem;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>My <span>Certificates</span></h1>
+  <div class="counter" id="certCount">0+</div>
+  <a href="index.html" class="back-btn">⬅ Back to Home</a>
+</header>
+
+<section class="cards">
+  <div class="card"><h3>Winner Spectrum 2k24</h3><p>Awarded for winning Spectrum 2k24 competition.</p></div>
+  <div class="card"><h3>PCB Workshop</h3><p>Participation in PCB Workshop.</p></div>
+  <div class="card"><h3>Ideathon</h3><p>Participation in Ideathon event.</p></div>
+  <div class="card"><h3>Electra 2k24</h3><p>Winner of Electra 2k24 competition.</p></div>
+  <div class="card"><h3>Spectrum Coordinator</h3><p>Recognition as Spectrum Coordinator.</p></div>
+  <div class="card"><h3>Entrepreneurship Development</h3><p>Certificate in Entrepreneurship Development.</p></div>
+  <div class="card"><h3>Udemy C Mastering Course</h3><p>Completed C programming mastering course on Udemy.</p></div>
+  <div class="card"><h3>Web Development Internship</h3><p>Completed Web Development Internship tasks.</p></div>
+  <div class="card"><h3>AI Workshop</h3><p>Participation in AI Workshop.</p></div>
+  <div class="card"><h3>Master AI Workshop</h3><p>Participation in Master AI Workshop.</p></div>
+  <div class="card"><h3>ISP Program Direct Entry Contest</h3><p>Certificate for contest participation.</p></div>
+  <div class="card"><h3>Google Analytics</h3><p>Completed Google Analytics training.</p></div>
+  <div class="card"><h3>Developing Static Web Page</h3><p>Completed course on static web page development.</p></div>
+  <div class="card"><h3>Introduction to Web</h3><p>Introductory course in Web development.</p></div>
+  <div class="card"><h3>Introduction to Cloud Computing</h3><p>Basic Cloud Computing course completion.</p></div>
+  <div class="card"><h3>Email Writing Skills</h3><p>Certificate in professional email writing skills.</p></div>
+  <div class="card"><h3>Design Thinking</h3><p>Certificate in Design Thinking methodology.</p></div>
+  <div class="card"><h3>Design Thinking for Innovation</h3><p>Certificate in innovative design thinking approaches.</p></div>
+  <div class="card"><h3>C Programming</h3><p>Completed C Programming course.</p></div>
+  <div class="card"><h3>Full Stack Web Development MERN Stack</h3><p>Completed Full Stack MERN course.</p></div>
+  <div class="card"><h3>GitHub</h3><p>Certificate for GitHub skills.</p></div>
+  <div class="card"><h3>Group Discussion</h3><p>Participation in Group Discussion training.</p></div>
+  <div class="card"><h3>HR Interview Course</h3><p>Completed HR Interview training course.</p></div>
+  <div class="card"><h3>HTML Course</h3><p>Completed HTML course.</p></div>
+  <div class="card"><h3>Python Course</h3><p>Completed Python course.</p></div>
+  <div class="card"><h3>Resume</h3><p>Completed Resume preparation course.</p></div>
+  <div class="card"><h3>JAVA Course</h3><p>Completed Java programming course.</p></div>
+  <div class="card"><h3>Introduction To Cyber Security</h3><p>Introductory Cyber Security course.</p></div>
+  <div class="card"><h3>Chandrayaan</h3><p>Participation in Chandrayaan related activity.</p></div>
+  <div class="card"><h3>National Space Day Quiz</h3><p>Participation in National Space Day Quiz.</p></div>
+  <div class="card"><h3>Course on Computer Concepts</h3><p>Completed basic computer concepts course.</p></div>
+  <div class="card"><h3>NSS</h3><p>Participation in NSS activities.</p></div>
+  <div class="card"><h3>Tally Prime</h3><p>Completed Tally Prime course.</p></div>
+  <div class="card"><h3>Basic Computer Course</h3><p>Certificate in basic computer course.</p></div>
+  <div class="card"><h3>HTML</h3><p>Certificate for HTML course completion.</p></div>
+  <div class="card"><h3>AICTE</h3><p>AICTE participation certificate.</p></div>
+  <div class="card"><h3>Digital Gramin Seva</h3><p>Certificate in Digital Gramin Seva initiative.</p></div>
+</section>
+
+<script>
+  const counter = document.getElementById("certCount");
+  let count=0,target=36; // total certificates
+  const updateCount=()=>{
+    if(count<target){
+      count++;
+      counter.textContent=count+"+";
+      setTimeout(updateCount,30);
+    }
+  };
+  updateCount();
+
+  const cards=document.querySelectorAll(".card");
+  const observer=new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){entry.target.classList.add("show");}
+    });
+  },{threshold:0.3});
+  cards.forEach(card=>observer.observe(card));
+</script>
+
+</body>
+</html>

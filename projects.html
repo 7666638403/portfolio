@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Projects</title>
+<style>
+  * {margin:0; padding:0; box-sizing:border-box; font-family:"Poppins", sans-serif;}
+  body {
+    min-height:100vh;
+    background: linear-gradient(-45deg,#1e3c72,#2a5298,#0b0b3b,#1b1b7b);
+    background-size:400% 400%;
+    animation: gradientBG 15s ease infinite;
+    color:#fff;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding-bottom:50px;
+  }
+
+  @keyframes gradientBG {
+    0% {background-position:0% 50%;}
+    50% {background-position:100% 50%;}
+    100% {background-position:0% 50%;}
+  }
+
+  header {
+    text-align:center;
+    margin:40px 20px 20px;
+  }
+
+  header h1 {
+    font-size:2.3rem;
+    font-weight:700;
+    opacity:0;
+    transform:translateY(-30px);
+    animation: fadeDown 1s forwards;
+  }
+
+  header h1 span {color:#ffcc00;}
+
+  @keyframes fadeDown {
+    to {opacity:1; transform:translateY(0);}
+  }
+
+  .back-btn {
+    display:inline-block;
+    margin-top:20px;
+    padding:10px 20px;
+    background:#fff;
+    color:#1e3c72;
+    border-radius:8px;
+    font-weight:600;
+    text-decoration:none;
+    transition:0.4s;
+  }
+
+  .back-btn:hover {
+    background:#ffcc00;
+    color:#000;
+    transform: scale(1.1);
+  }
+
+  .counter {
+    font-size:1.7rem;
+    color:#ffcc00;
+    font-weight:700;
+    margin-top:10px;
+    opacity:0;
+    transform: translateY(-20px);
+    animation: fadeDown 1s 0.5s forwards;
+  }
+
+  .cards {
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:25px;
+    width:90%;
+    margin:50px auto;
+  }
+
+  .card {
+    background: rgba(255,255,255,0.1);
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 8px 16px rgba(0,0,0,0.3);
+    transition: transform 0.5s, box-shadow 0.5s;
+    opacity:0;
+    transform: translateY(40px) rotateX(10deg);
+  }
+
+  .card.show {
+    opacity:1;
+    transform: translateY(0) rotateX(0);
+  }
+
+  .card:hover {
+    transform: translateY(-10px) rotateX(3deg);
+    box-shadow:0 12px 28px rgba(0,255,204,0.6);
+  }
+
+  .card h3 {margin-bottom:10px; font-size:1.3rem; color:#ffcc00;}
+  .card p {font-size:0.95rem; color:#e0e0e0; margin-bottom:15px;}
+
+  @media (max-width:768px) {
+    header h1 {font-size:1.8rem;}
+    .back-btn {padding:8px 16px; font-size:0.9rem;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>My <span>Projects</span></h1>
+  <div class="counter" id="projectCount">0+</div>
+  <a href="index.html" class="back-btn">⬅ Back to Home</a>
+</header>
+
+<section class="cards">
+  <!-- Example Project Cards -->
+  <div class="card">
+    <h3>RFID Smart Attendance System</h3>
+    <p>Logs attendance data to Google Sheets using ESP8266, MFRC522 RFID, and LCD I2C display.</p>
+  </div>
+
+  <div class="card">
+    <h3>Water Level Monitoring System</h3>
+    <p>ESP8266 based ultrasonic water level monitoring with Blynk dashboard and buzzer alert.</p>
+  </div>
+
+  <div class="card">
+    <h3>Arduino Motor Driver Control</h3>
+    <p>Automated motor control using L298N with relay timing and directional control.</p>
+  </div>
+
+  <div class="card">
+    <h3>Bluetooth Controlled Car</h3>
+    <p>Arduino Uno + L298N based car controlled via mobile app using HC-05 Bluetooth module.</p>
+  </div>
+
+  <div class="card">
+    <h3>Flex Sensor Hand Motion Control</h3>
+    <p>Detects finger bending and hand motion using flex sensors, displays data on Serial Monitor.</p>
+  </div>
+
+  <div class="card">
+    <h3>IR Traffic Detection System</h3>
+    <p>Detects left/right traffic using 4 IR sensors, controls motor and buzzer accordingly.</p>
+  </div>
+
+  <div class="card">
+    <h3>Automatic Poultry Temperature Control</h3>
+    <p>DHT11 sensor with 2 relays for automatic temperature-based control in poultry farms.</p>
+  </div>
+
+  <div class="card">
+    <h3>MQ Smoke Detector</h3>
+    <p>MQ sensor detects smoke and lights LEDs (Green, White, Red) with buzzer alert.</p>
+  </div>
+
+  <div class="card">
+    <h3>Soil Moisture Pump Control</h3>
+    <p>Water pump turns ON/OFF based on soil moisture sensor readings for smart irrigation.</p>
+  </div>
+
+  <div class="card">
+    <h3>ESP8266 LDR IoT Project</h3>
+    <p>LDR sensor detects light/dark conditions and triggers Blynk LED widget and buzzer.</p>
+  </div>
+
+  <div class="card">
+    <h3>Gussa Random Number Game</h3>
+    <p>Web-based game using HTML, Python, React.js, and CSS Sprites for interactive random number guessing.</p>
+  </div>
+
+  <div class="card">
+    <h3>Thermoelectric Generator</h3>
+    <p>Captures waste heat to generate electricity for remote power, portable devices, and industrial use.</p>
+  </div>
+
+  <div class="card">
+    <h3>Smart Announcement System</h3>
+    <p>Automated real-time announcements with notifications in public spaces and digital products.</p>
+  </div>
+
+  <div class="card">
+    <h3>AI-Powered Virtual Keyboard</h3>
+    <p>Touchless typing using hand gestures with OpenCV, MediaPipe, and Python pyautogui simulation.</p>
+  </div>
+
+  <div class="card">
+    <h3>Remote Home Appliance Control</h3>
+    <p>Control home appliances via 4 relays and WiFi using a remote system.</p>
+  </div>
+
+  <!-- Add remaining projects up to 30 similarly -->
+</section>
+
+<script>
+  // Counter Animation
+  const counter = document.getElementById("projectCount");
+  let count = 0, target = 30; // total projects
+  const updateCount = () => {
+    if(count < target){
+      count++;
+      counter.textContent = count + "+";
+      setTimeout(updateCount, 50);
+    }
+  };
+  updateCount();
+
+  // Scroll Fade-Up Animation for cards
+  const cards = document.querySelectorAll(".card");
+  const observer = new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){
+        entry.target.classList.add("show");
+      }
+    });
+  }, {threshold:0.3});
+  cards.forEach(card => observer.observe(card));
+</script>
+
+</body>
+</html>

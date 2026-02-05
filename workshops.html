@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Workshops & Internships</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:"Poppins",sans-serif;}
+  body{
+    min-height:100vh;
+    background:linear-gradient(-45deg,#1e3c72,#2a5298,#0b0b3b,#1b1b7b);
+    background-size:400% 400%;
+    animation: gradientBG 15s ease infinite;
+    color:#fff;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding-bottom:50px;
+  }
+
+  @keyframes gradientBG{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+  }
+
+  header{text-align:center;margin:40px 20px 20px;}
+  header h1{font-size:2.3rem;font-weight:700;opacity:0;transform:translateY(-30px);animation: fadeDown 1s forwards;}
+  header h1 span{color:#ffcc00;}
+  @keyframes fadeDown{to{opacity:1;transform:translateY(0);}}
+  .back-btn{display:inline-block;margin-top:20px;padding:10px 20px;background:#fff;color:#1e3c72;border-radius:8px;font-weight:600;text-decoration:none;transition:0.4s;}
+  .back-btn:hover{background:#ffcc00;color:#000;transform: scale(1.1);}
+  .counter{font-size:1.7rem;color:#ffcc00;font-weight:700;margin-top:10px;opacity:0;transform: translateY(-20px);animation: fadeDown 1s 0.5s forwards;}
+
+  .cards{display:grid;grid-template-columns: repeat(auto-fit,minmax(250px,1fr));gap:25px;width:90%;margin-top:50px;}
+
+  .card{
+    background: rgba(255,255,255,0.1);
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 8px 16px rgba(0,0,0,0.3);
+    transition: transform 0.5s, box-shadow 0.5s, border 0.5s;
+    opacity:0;
+    transform: translateY(40px);
+  }
+
+  .card.show{opacity:1; transform: translateY(0);}
+  .card:hover{
+    transform: translateY(-10px) scale(1.05);
+    box-shadow:0 12px 28px rgba(0,255,204,0.6);
+    border:2px solid #00ffcc;
+  }
+
+  .card h3{margin-bottom:10px;font-size:1.3rem;color:#ffcc00;}
+  .card p{font-size:0.9rem;color:#e0e0e0;margin-bottom:0;}
+
+  @media(max-width:768px){
+    header h1{font-size:1.8rem;}
+    .back-btn{padding:8px 16px;font-size:0.9rem;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>My <span>Workshops & Internships</span></h1>
+  <div class="counter" id="workCount">0+</div>
+  <a href="index.html" class="back-btn">⬅ Back to Home</a>
+</header>
+
+<section class="cards">
+  <!-- Example Workshop & Internship Cards -->
+  <div class="card"><h3>PCB Design Workshop</h3><p>Conducted a 2-day hands-on PCB Design Workshop. Government College of Engineering, Karad</p></div>
+  <div class="card"><h3>Web Development Internship</h3><p>Completed front-end development tasks and projects.</p></div>
+  <div class="card"><h3>Cybersecurity Internship</h3><p>Learned ethical hacking and penetration testing techniques.</p></div>
+  <div class="card"><h3>AI Workshop</h3><p>Participated in hands-on AI Workshop with projects.</p></div>
+  <div class="card"><h3>Master AI Workshop</h3><p>Advanced AI workshop participation certificate.</p></div>
+  <div class="card"><h3>Entrepreneurship Development Workshop</h3><p>Completed 3-day entrepreneurship skills workshop.</p></div>
+  <div class="card"><h3>Octanet Internship</h3><p>Web development internship completion certificate.</p></div>
+  <div class="card"><h3>Cognifyz Internship</h3><p>Front-End Development internship completion.</p></div>
+  <div class="card"><h3>Python Internship</h3><p>Hands-on Python internship certificate.</p></div>
+  <div class="card"><h3>Innovation Club Workshop</h3><p>Participated in college innovation club activities.</p></div>
+</section>
+
+<script>
+  const counter = document.getElementById("workCount");
+  let count=0,target=10; // total workshops & internships
+  const updateCount=()=>{
+    if(count<target){
+      count++;
+      counter.textContent=count+"+";
+      setTimeout(updateCount,30);
+    }
+  };
+  updateCount();
+
+  const cards=document.querySelectorAll(".card");
+  const observer=new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){entry.target.classList.add("show");}
+    });
+  },{threshold:0.3});
+  cards.forEach(card=>observer.observe(card));
+</script>
+
+</body>
+</html>
